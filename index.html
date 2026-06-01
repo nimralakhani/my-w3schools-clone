@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My W3Schools Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Top Header -->
+    <header>
+        <h1>My<span class="green">Tutorial</span></h1>
+    </header>
+
+    <div class="container">
+        <!-- Sidebar -->
+        <nav class="sidebar">
+            <h3>HTML Tutorial</h3>
+            <a href="#">HTML Introduction</a>
+            <a href="#">HTML Editors</a>
+            <a href="#">HTML Elements</a>
+            <a href="#" class="active">HTML Attributes</a>
+            
+            <h3>CSS Tutorial</h3>
+            <a href="#">CSS Intro</a>
+            <a href="#">CSS Colors</a>
+        </nav>
+
+        <!-- Main Content -->
+        <main>
+            <h2>HTML Attributes</h2>
+            <p>The HTML <code>href</code> attribute defines the URL of the page the link goes to.</p>
+            
+            <hr>
+            
+            <h3>Try it Yourself</h3>
+            <p>Modify the code below and click "Run":</p>
+
+            <!-- Editor Section -->
+            <div class="editor-box">
+                <textarea id="codeEditor" placeholder="Type HTML here...">
+<a href="https://www.google.com">Visit Google</a>
+<h1 style="color:red;">Hello World</h1>
+<p>This is my paragraph.</p>
+                </textarea>
+                <button onclick="runCode()">Run &#9658;</button>
+            </div>
+
+            <!-- Output Section -->
+            <h3>Result:</h3>
+            <div class="output-box">
+                <iframe id="previewFrame"></iframe>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
